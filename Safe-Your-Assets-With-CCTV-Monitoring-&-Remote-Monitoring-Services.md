@@ -1,0 +1,1 @@
+[CCTV Monitoring](https://www.hrs-security.com/cctv-remote-monitoring-services-and-systems/) is essential for protecting your assets. HRS Security Services provides trustworthy CCTV and remote monitoring services in Singapore using modern technology and highly qualified staff, guaranteeing your facilities are secure and under constant observation. 
